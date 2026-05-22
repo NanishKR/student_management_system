@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System</title>
+
+    <style>
+
+        body{
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right,#4facfe,#00f2fe);
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            height:100vh;
+        }
+
+        .container{
+            background:white;
+            padding:40px;
+            border-radius:15px;
+            width:350px;
+            box-shadow:0 4px 10px rgba(0,0,0,0.2);
+        }
+
+        h1{
+            text-align:center;
+            margin-bottom:25px;
+            color:#333;
+        }
+
+        input{
+            width:100%;
+            padding:12px;
+            margin:10px 0;
+            border:1px solid #ccc;
+            border-radius:8px;
+        }
+
+        button{
+            width:100%;
+            padding:12px;
+            border:none;
+            border-radius:8px;
+            color:white;
+            font-size:16px;
+            cursor:pointer;
+            margin-top:10px;
+        }
+
+        .student-btn{
+            background:#28a745;
+        }
+
+        .teacher-btn{
+            background:#007bff;
+        }
+
+        button:hover{
+            opacity:0.9;
+        }
+
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Student Management</h1>
+
+    <!-- Student Form -->
+    <form action="/student" method="POST">
+
+        <input type="text" name="student_name" placeholder="Student Name" required>
+
+        <input type="email" name="student_email" placeholder="Student Email" required>
+
+        <button type="submit" class="student-btn">
+            Student Login
+        </button>
+
+    </form>
+
+    <br>
+
+    <!-- Teacher Form -->
+    <form action="/teacher" method="POST">
+
+        <input type="text" name="teacher_name" placeholder="Teacher Name" required>
+
+        <input type="password" name="teacher_password" placeholder="Teacher Password" required>
+
+        <button type="submit" class="teacher-btn">
+            Teacher Login
+        </button>
+
+    </form>
+
+</div>
+
+</body>
+</html>
